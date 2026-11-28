@@ -827,3 +827,11 @@ h1 em, h2 em { background: var(--gradient-vice); -webkit-background-clip: text; 
 .map-dialog .visual-map .map-canvas { aspect-ratio: 1365 / 768; }
 .map-dialog .map-drawing { object-fit: contain; }
 @media (max-width: 767px) { .sales-page .mid-cta .product-mockup.product-artwork { margin-top: 30px; } }
+
+/* Element-built product mockup: transparent backdrop, decision map on browser and phone screens. */
+.mockup-screen { height: calc(100% - 23px); background: var(--night); display: flex; align-items: center; justify-content: center; }
+.mockup-screen img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.mockup-phone-screen { aspect-ratio: .95; background: var(--night); }
+.mockup-phone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: 30% center; display: block; }
+@media (max-width: 767px) { .mockup-screen { height: calc(100% - 16px); } }
+.product-mockup .mockup-book { z-index: 2; } .product-mockup .mockup-phone { z-index: 2; } .product-mockup .mockup-seal { z-index: 3; }
