@@ -816,7 +816,7 @@ h1 em, h2 em { background: var(--gradient-vice); -webkit-background-clip: text; 
 @media (max-width: 767px) { .limited-offer-banner { min-height: 42px; font-size: 12px; } }
 
 /* Seller-supplied artwork is displayed whole, without device overlays or cropping. */
-.sales-page .product-mockup.product-artwork { position: relative; inset: auto; width: min(750px, 100%); max-width: 100%; height: auto; aspect-ratio: 1365 / 768; transform: none; margin: 28px auto 20px; }
+.sales-page .product-mockup.product-artwork { position: relative; inset: auto; width: min(750px, 100%); max-width: 100%; height: auto; aspect-ratio: 1264 / 528; transform: none; margin: 28px auto 20px; }
 .product-artwork img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .sales-page .mid-cta .product-mockup.product-artwork { width: 100%; margin: 0; }
 .sales-page .offer-cover { height: auto; background: transparent; }
