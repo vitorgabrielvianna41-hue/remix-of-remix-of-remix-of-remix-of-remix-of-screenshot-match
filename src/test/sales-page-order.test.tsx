@@ -27,7 +27,7 @@ describe("Ordem da página de vendas", () => {
     const Component = Route.options.component as FC;
     render(<Component />);
 
-    for (const name of ["Lucas Almeida", "Felipe Souza", "Rafael Costa", "Matheus Oliveira"]) {
+    for (const name of ["Gabriel Santos", "Lucas Ferreira", "Rafael Costa", "Matheus Oliveira"]) {
       expect(screen.getAllByText(name).length).toBeGreaterThan(0);
     }
   });

@@ -8,10 +8,10 @@ import bonusDinheiro from "@/assets/bonus-dinheiro.png.asset.json";
 import bonusCodigos from "@/assets/bonus-codigos-missoes.png.asset.json";
 import bonusTrofeus from "@/assets/bonus-trofeus.png.asset.json";
 import bonusAtualizacoes from "@/assets/bonus-atualizacoes.png.asset.json";
+import depoimentoGabriel from "@/assets/depoimento-6.png.asset.json";
 import depoimentoLucas from "@/assets/depoimento-7.png.asset.json";
-import depoimentoFelipe from "@/assets/depoimento-8.png.asset.json";
-import depoimentoRafael from "@/assets/depoimento-9.png.asset.json";
-import depoimentoMatheus from "@/assets/depoimento-10.png.asset.json";
+import depoimentoRafael from "@/assets/depoimento-8.png.asset.json";
+import depoimentoMatheus from "@/assets/depoimento-9.png.asset.json";
 import { VideoBackground } from "@/components/sales/video-background";
 import { ProductMockup } from "@/components/sales/product-mockup";
 import { VisualMap, mapSamples } from "@/components/sales/visual-map";
@@ -49,10 +49,10 @@ const bonuses = [
 ];
 
 const testimonials = [
-  { name: "Lucas Almeida", image: depoimentoLucas.url, quote: "Gostei porque tá tudo organizado. Não preciso ficar procurando informações separadas." },
-  { name: "Felipe Souza", image: depoimentoFelipe.url, quote: "São 150 mapas mesmo kkk. Gostei de ter tudo reunido em um só lugar." },
-  { name: "Rafael Costa", image: depoimentoRafael.url, quote: "Achei muito interessante a organização dos mapas. Pra quem gosta de explorar, é muito útil." },
-  { name: "Matheus Oliveira", image: depoimentoMatheus.url, quote: "Ficou bem mais fácil visualizar as regiões e os pontos de exploração." },
+  { name: "Gabriel Santos", image: depoimentoGabriel.url, quote: "Os mapas são muito bonitos. Gostei principalmente de como tá tudo separado e explicado." },
+  { name: "Lucas Ferreira", image: depoimentoLucas.url, quote: "Gostei bastante de poder consultar tudo pelo celular. Não preciso abrir um monte de vídeo pra procurar uma informação." },
+  { name: "Rafael Costa", image: depoimentoRafael.url, quote: "Por 10 reais veio bastante coisa kkkkk. Gostei da quantidade de mapas e da organização." },
+  { name: "Matheus Oliveira", image: depoimentoMatheus.url, quote: "Os 150 guias vieram muito organizados, gostei demais. Vai facilitar muito na hora de explorar o jogo." },
 ];
 
 const faqs = [
@@ -116,9 +116,9 @@ function Index() {
 
       <section className="offer-section section-space" id="oferta"><div className="container"><SectionTitle eyebrow="MAIS JOGO. MENOS PROCURA." title="O que muda com os" accent="150 guias visuais" description="Um único pacote com guias para fazer todos os 14 finais de GTA 6." /><div className="offer-comparison"><div className="complete-offer"><div className="offer-ribbon"><Trophy size={15} />PROJETO 14 FINAIS · GTA 6</div><div className="offer-cover"><ProductMockup small /></div><div className="offer-inner"><span className="comparison-eyebrow">ACESSO COMPLETO</span><h3>150 GUIAS VISUAIS<span>GTA 6</span></h3><p className="offer-subtitle">150 guias. Todos os 14 finais de GTA 6.</p><div className="price"><span>R$</span><strong>10<span>,00</span></strong></div><span className="payment-note">Pagamento único · Sem mensalidade</span><ul>{[`${offer.guideCount} guias visuais para consulta rápida`, `Guias para fazer todos os ${offer.endingCount} finais`, "4 bônus exclusivos inclusos", "Acesso digital após a confirmação", "Consulte no celular, tablet ou computador", `${offer.guaranteeDays} dias de garantia`].map(text => <li key={text}><Check size={16} />{text}</li>)}</ul><PurchaseCTA label="QUERO ACESSO COMPLETO" onClick={buy} /><div className="offer-security"><LockKeyhole size={13} /><span>Material digital</span><span>·</span><ShieldCheck size={13} /><span>Garantia de {offer.guaranteeDays} dias</span></div></div></div></div></div></section>
 
-      <section className="social-section section-space" id="provas"><div className="container"><SectionTitle eyebrow="RELATOS DA EDIÇÃO ANTERIOR" title="O que diz" accent="quem já garantiu" description="Relatos de clientes da edição anterior de mapas." /><div className="social-carousel" aria-label="Depoimentos de clientes"><div className="social-carousel-track">{[...testimonials, ...testimonials].map((item, i) => { const index = i % testimonials.length; const cloned = i >= testimonials.length; return <article className={`social-item social-tone-${index}`} key={`${item.name}-${i}`} aria-hidden={cloned || undefined}><Button variant="preview" className="social-shot" aria-label={`Ampliar conversa de ${item.name}`} tabIndex={cloned ? -1 : undefined} onClick={() => setExpandedSocial(index)}><img src={item.image} alt={`Conversa com ${item.name}`} loading="lazy" width={1254} height={1254} /><span className="gallery-expand"><ArrowUpRight /></span></Button><div className="gallery-caption"><span className="social-name"><BadgeCheck size={14} />{item.name}</span><p className="social-quote">{item.quote}</p></div></article>; })}</div></div></div></section>
+      <section className="social-section section-space" id="provas"><div className="container"><SectionTitle eyebrow="MENSAGENS DE QUEM JÁ RECEBEU" title="O que diz" accent="quem já garantiu" description="Conversas enviadas por quem já recebeu o material." /><div className="social-carousel" aria-label="Depoimentos de clientes"><div className="social-carousel-track">{[...testimonials, ...testimonials].map((item, i) => { const index = i % testimonials.length; const cloned = i >= testimonials.length; return <article className={`social-item social-tone-${index}`} key={`${item.name}-${i}`} aria-hidden={cloned || undefined}><Button variant="preview" className="social-shot" aria-label={`Ampliar conversa de ${item.name}`} tabIndex={cloned ? -1 : undefined} onClick={() => setExpandedSocial(index)}><img src={item.image} alt={`Conversa com ${item.name}`} loading="lazy" width={1254} height={1254} /><span className="gallery-expand"><ArrowUpRight /></span></Button><div className="gallery-caption"><span className="social-name"><BadgeCheck size={14} />{item.name}</span><p className="social-quote">{item.quote}</p></div></article>; })}</div></div></div></section>
 
-      <section className="guarantee-section"><div className="container guarantee-layout"><div className="guarantee-seal"><ShieldCheck size={34} /><strong>{offer.guaranteeDays}</strong><span>DIAS DE GARANTIA</span></div><div><span className="eyebrow">SUA COMPRA, SEM PRESSÃO</span><h2>Conheça o material<br /><em>com {offer.guaranteeDays} dias de garantia</em></h2><p>Você tem <strong>{offer.guaranteeDays} dias</strong> para conhecer o material. Se não for para você, solicite o reembolso dentro do prazo. Simples assim.</p></div></div></section>
+      <section className="guarantee-section"><div className="container guarantee-layout"><div className="guarantee-seal"><ShieldCheck size={24} /><strong>{offer.guaranteeDays}</strong><span>DIAS DE GARANTIA</span></div><div><span className="eyebrow">SUA COMPRA, SEM PRESSÃO</span><h2>Conheça o material<br /><em>com {offer.guaranteeDays} dias de garantia</em></h2><p>Você tem <strong>{offer.guaranteeDays} dias</strong> para conhecer o material. Se não for para você, solicite o reembolso dentro do prazo. Simples assim.</p></div></div></section>
 
       <section className="faq-section section-space" id="faq"><div className="container faq-container"><SectionTitle eyebrow="SEM DÚVIDAS NO CAMINHO" title="Perguntas" accent="frequentes" /><Accordion type="single" collapsible className="faq-accordion">{faqs.map((faq, i) => <AccordionItem value={`faq-${i}`} key={faq.question}><AccordionTrigger>{faq.question}</AccordionTrigger><AccordionContent>{faq.answer}</AccordionContent></AccordionItem>)}</Accordion><div className="faq-bottom"><ShieldCheck size={17} /><span>150 guias visuais. Pagamento único. {offer.guaranteeDays} dias de garantia.</span></div></div></section>
     </main>
