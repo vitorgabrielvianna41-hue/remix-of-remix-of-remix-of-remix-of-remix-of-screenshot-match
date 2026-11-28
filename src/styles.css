@@ -819,7 +819,7 @@ h1 em, h2 em { background: var(--gradient-vice); -webkit-background-clip: text; 
 .sales-page .product-mockup.product-artwork { position: relative; inset: auto; width: min(750px, 100%); max-width: 100%; height: auto; aspect-ratio: 1264 / 528; transform: none; margin: 28px auto 20px; }
 .product-artwork img { display: block; width: 100%; height: auto; border-radius: 8px; }
 .sales-page .mid-cta .product-mockup.product-artwork { width: 100%; margin: 0; }
-.sales-page .offer-cover { height: auto; background: transparent; }
+.sales-page .offer-cover { height: 210px; background: var(--secondary); }
 .sales-page .offer-cover .product-mockup.product-artwork { width: 100%; margin: 0; }
 .sales-page .offer-cover .product-artwork img { border-radius: 0; }
 .sales-page .visual-map .map-canvas { aspect-ratio: 1365 / 768; }
@@ -835,3 +835,4 @@ h1 em, h2 em { background: var(--gradient-vice); -webkit-background-clip: text; 
 .mockup-phone-screen img { width: 100%; height: 100%; object-fit: cover; object-position: 30% center; display: block; }
 @media (max-width: 767px) { .mockup-screen { height: calc(100% - 16px); } }
 .product-mockup .mockup-book { z-index: 2; } .product-mockup .mockup-phone { z-index: 2; } .product-mockup .mockup-seal { z-index: 3; }
+@media (max-width: 760px) { .sales-page .offer-cover { height: 190px; } }

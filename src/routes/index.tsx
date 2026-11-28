@@ -4,8 +4,8 @@ import { ArrowRight, ArrowUpRight, BadgeCheck, Check, Clock3, Eye, Layers3, List
 import { Button } from "@/components/ui/button";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 import { Dialog, DialogContent, DialogDescription, DialogTitle } from "@/components/ui/dialog";
-import bonusChecklist from "@/assets/bonus-checklist.png.asset.json";
-import bonusRota from "@/assets/bonus-rota.png.asset.json";
+import bonusDinheiro from "@/assets/bonus-dinheiro.png.asset.json";
+import bonusCodigos from "@/assets/bonus-codigos-missoes.png.asset.json";
 import bonusTrofeus from "@/assets/bonus-trofeus.png.asset.json";
 import bonusAtualizacoes from "@/assets/bonus-atualizacoes.png.asset.json";
 import depoimentoLucas from "@/assets/depoimento-7.png.asset.json";
@@ -42,8 +42,8 @@ const benefits = [
 
 
 const bonuses = [
-  { icon: ListChecks, image: bonusChecklist.url, title: "Checklist imprimível de Platina", text: "Uma lista para marcar cada conquista e acompanhar o que falta para o 100%." },
-  { icon: Map, image: bonusRota.url, title: "Rota otimizada de 100%", text: "Uma sugestão de ordem para explorar Leonida com menos idas e vindas." },
+  { icon: ListChecks, image: bonusDinheiro.url, title: "Dinheiro", text: "12 métodos para fazer dinheiro, com o ganho publicado nas fontes." },
+  { icon: Map, image: bonusCodigos.url, title: "Códigos e missões", text: "18 códigos, checklist de 91 missões e 28 coisas para não perder." },
   { icon: Trophy, image: bonusTrofeus.url, title: "Guia de troféus difíceis", text: "Dicas visuais para as conquistas que mais travam os jogadores." },
   { icon: Zap, image: bonusAtualizacoes.url, title: "Atualizações do material", text: "Receba melhorias e novos mapas adicionados ao guia, sem custo extra." },
 ];
